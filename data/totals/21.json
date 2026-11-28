@@ -35,20 +35,20 @@
    "date": "2026-11-26T09:28:19.000000Z"
   },
   {
-   "user": "albut3",
+   "user": "Argent2home",
    "rank": 5,
+   "rps": 137160,
+   "score": 331343,
+   "boards": 13,
+   "date": "2026-11-28T09:51:48.000000Z"
+  },
+  {
+   "user": "albut3",
+   "rank": 6,
    "rps": 134157,
    "score": 331339,
    "boards": 13,
    "date": "2026-10-25T04:37:54.000000Z"
-  },
-  {
-   "user": "Argent2home",
-   "rank": 5,
-   "rps": 137160,
-   "score": 331339,
-   "boards": 13,
-   "date": "2026-11-28T06:00:57.000000Z"
   },
   {
    "user": "mercysnow",
@@ -69,7 +69,7 @@
   {
    "user": "fuji_luck",
    "rank": 9,
-   "rps": 89854,
+   "rps": 89345,
    "score": 331026,
    "boards": 13,
    "date": "2021-08-24T09:51:19.000000Z"
