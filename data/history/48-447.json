@@ -56,6 +56,18 @@
    "console": 4,
    "comment": "コメントなし",
    "tie": true
+  },
+  {
+   "id": 20658,
+   "uid": 315578536,
+   "user": "96_Leaf",
+   "score": 264,
+   "date": "2026-11-28T21:00:32.000000Z",
+   "video": "https://youtu.be/pxmw2qc7QJI",
+   "img": "20261129-060032-1758018360.jpg",
+   "console": 4,
+   "comment": "トステラス",
+   "tie": false
   }
  ],
  "lower_is_better": false
