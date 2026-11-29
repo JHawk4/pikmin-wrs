@@ -5,15 +5,15 @@
   {
    "user": "Bl6AltMzq5Jx4aM",
    "rank": 1,
-   "rps": 193832,
-   "score": 13437,
-   "boards": 35,
-   "date": "2026-11-16T11:30:57.000000Z"
+   "rps": 196675,
+   "score": 13750,
+   "boards": 36,
+   "date": "2026-11-29T15:03:51.000000Z"
   },
   {
    "user": "6harapikumin",
    "rank": 2,
-   "rps": 76555,
+   "rps": 76575,
    "score": 11007,
    "boards": 37,
    "date": "2026-11-15T14:08:41.000000Z"
@@ -21,7 +21,7 @@
   {
    "user": "albut3",
    "rank": 3,
-   "rps": 136849,
+   "rps": 137222,
    "score": 11000,
    "boards": 26,
    "date": "2026-11-27T18:35:02.000000Z"
@@ -29,15 +29,15 @@
   {
    "user": "koppacha",
    "rank": 4,
-   "rps": 94615,
-   "score": 10109,
-   "boards": 35,
-   "date": "2026-11-14T19:11:49.000000Z"
+   "rps": 98214,
+   "score": 10730,
+   "boards": 37,
+   "date": "2026-11-29T13:55:15.000000Z"
   },
   {
    "user": "toripoppo0307",
    "rank": 5,
-   "rps": 113073,
+   "rps": 112997,
    "score": 9238,
    "boards": 28,
    "date": "2026-11-13T23:59:32.000000Z"
@@ -85,7 +85,7 @@
   {
    "user": "96_Leaf",
    "rank": 11,
-   "rps": 112181,
+   "rps": 112609,
    "score": 6836,
    "boards": 21,
    "date": "2026-11-28T21:00:32.000000Z"
@@ -117,7 +117,7 @@
   {
    "user": "kobachi_no_udon",
    "rank": 15,
-   "rps": 62533,
+   "rps": 63328,
    "score": 5701,
    "boards": 15,
    "date": "2026-11-28T17:58:57.000000Z"
@@ -181,7 +181,7 @@
   {
    "user": "hocotate",
    "rank": 23,
-   "rps": 29079,
+   "rps": 28984,
    "score": 5037,
    "boards": 15,
    "date": "2026-11-22T06:40:11.000000Z"
@@ -243,24 +243,32 @@
    "date": "2023-08-10T22:24:39.000000Z"
   },
   {
-   "user": "shiragawatanuki",
+   "user": "spark573",
    "rank": 31,
-   "rps": 29969,
+   "rps": 35615,
+   "score": 3605,
+   "boards": 11,
+   "date": "2026-11-29T14:28:25.000000Z"
+  },
+  {
+   "user": "shiragawatanuki",
+   "rank": 32,
+   "rps": 29901,
    "score": 3546,
    "boards": 9,
    "date": "2026-11-13T16:10:11.000000Z"
   },
   {
    "user": "pikitto",
-   "rank": 32,
-   "rps": 42790,
+   "rank": 33,
+   "rps": 42907,
    "score": 3537,
    "boards": 10,
    "date": "2026-11-12T23:59:07.000000Z"
   },
   {
    "user": "yakiniku",
-   "rank": 33,
+   "rank": 34,
    "rps": 22758,
    "score": 3301,
    "boards": 7,
@@ -268,7 +276,7 @@
   },
   {
    "user": "pikpikradish",
-   "rank": 34,
+   "rank": 35,
    "rps": 10165,
    "score": 3236,
    "boards": 12,
@@ -276,7 +284,7 @@
   },
   {
    "user": "mikou_musicgame",
-   "rank": 35,
+   "rank": 36,
    "rps": 26099,
    "score": 3140,
    "boards": 11,
@@ -284,7 +292,7 @@
   },
   {
    "user": "Argent2home",
-   "rank": 36,
+   "rank": 37,
    "rps": 21225,
    "score": 2811,
    "boards": 8,
@@ -292,19 +300,11 @@
   },
   {
    "user": "noamoa",
-   "rank": 37,
+   "rank": 38,
    "rps": 12849,
    "score": 2758,
    "boards": 12,
    "date": "2023-09-06T23:49:52.000000Z"
-  },
-  {
-   "user": "spark573",
-   "rank": 38,
-   "rps": 29126,
-   "score": 2751,
-   "boards": 9,
-   "date": "2026-11-28T16:11:52.000000Z"
   },
   {
    "user": "shiocha78",
@@ -317,7 +317,7 @@
   {
    "user": "iid01",
    "rank": 40,
-   "rps": 31044,
+   "rps": 31719,
    "score": 2652,
    "boards": 9,
    "date": "2026-11-23T12:58:19.000000Z"
@@ -333,7 +333,7 @@
   {
    "user": "yukimi",
    "rank": 42,
-   "rps": 19298,
+   "rps": 19330,
    "score": 2423,
    "boards": 8,
    "date": "2026-11-28T10:08:54.000000Z"
@@ -373,7 +373,7 @@
   {
    "user": "SaSa_Nae",
    "rank": 47,
-   "rps": 15572,
+   "rps": 15750,
    "score": 1933,
    "boards": 6,
    "date": "2026-11-28T12:39:57.000000Z"
@@ -477,7 +477,7 @@
   {
    "user": "SiroganeRuby",
    "rank": 60,
-   "rps": 4428,
+   "rps": 4402,
    "score": 1083,
    "boards": 3,
    "date": "2026-11-26T08:34:04.000000Z"
@@ -573,7 +573,7 @@
   {
    "user": "himazinn",
    "rank": 72,
-   "rps": 5422,
+   "rps": 5547,
    "score": 698,
    "boards": 3,
    "date": "2026-11-17T13:41:41.000000Z"
@@ -717,7 +717,7 @@
   {
    "user": "pizza_dx",
    "rank": 89,
-   "rps": 3165,
+   "rps": 3209,
    "score": 376,
    "boards": 2,
    "date": "2026-11-11T18:53:52.000000Z"
