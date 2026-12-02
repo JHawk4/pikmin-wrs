@@ -5,7 +5,7 @@
   {
    "user": "96_Leaf",
    "rank": 1,
-   "rps": 34312,
+   "rps": 34511,
    "score": 2652,
    "boards": 9,
    "date": "2026-11-29T22:27:49.000000Z"
@@ -13,7 +13,7 @@
   {
    "user": "iid01",
    "rank": 1,
-   "rps": 32577,
+   "rps": 32757,
    "score": 2652,
    "boards": 9,
    "date": "2026-11-23T12:58:19.000000Z"
@@ -21,7 +21,7 @@
   {
    "user": "spark573",
    "rank": 3,
-   "rps": 28501,
+   "rps": 28656,
    "score": 2643,
    "boards": 9,
    "date": "2026-11-29T14:28:25.000000Z"
@@ -29,7 +29,7 @@
   {
    "user": "albut3",
    "rank": 4,
-   "rps": 28840,
+   "rps": 28984,
    "score": 2625,
    "boards": 9,
    "date": "2026-11-27T18:35:02.000000Z"
@@ -53,7 +53,7 @@
   {
    "user": "koppacha",
    "rank": 7,
-   "rps": 16180,
+   "rps": 16153,
    "score": 2412,
    "boards": 9,
    "date": "2026-11-29T13:55:15.000000Z"
@@ -61,7 +61,7 @@
   {
    "user": "6harapikumin",
    "rank": 8,
-   "rps": 16150,
+   "rps": 16252,
    "score": 2410,
    "boards": 9,
    "date": "2026-11-15T14:08:41.000000Z"
@@ -69,7 +69,7 @@
   {
    "user": "Bl6AltMzq5Jx4aM",
    "rank": 9,
-   "rps": 29430,
+   "rps": 29610,
    "score": 2113,
    "boards": 8,
    "date": "2026-11-29T15:03:51.000000Z"
@@ -77,26 +77,26 @@
   {
    "user": "Mutou_p2pw",
    "rank": 10,
-   "rps": 17421,
+   "rps": 17530,
    "score": 2092,
    "boards": 7,
    "date": "2026-11-30T10:34:13.000000Z"
   },
   {
-   "user": "SaSa_Nae",
+   "user": "hocotate",
    "rank": 11,
-   "rps": 16218,
+   "rps": 12223,
+   "score": 1944,
+   "boards": 7,
+   "date": "2026-12-01T09:52:38.000000Z"
+  },
+  {
+   "user": "SaSa_Nae",
+   "rank": 12,
+   "rps": 16362,
    "score": 1933,
    "boards": 6,
    "date": "2026-11-28T12:39:57.000000Z"
-  },
-  {
-   "user": "hocotate",
-   "rank": 12,
-   "rps": 10449,
-   "score": 1799,
-   "boards": 6,
-   "date": "2026-11-22T06:40:11.000000Z"
   },
   {
    "user": "mercysnow",
@@ -141,7 +141,7 @@
   {
    "user": "pikitto",
    "rank": 18,
-   "rps": 8405,
+   "rps": 8522,
    "score": 818,
    "boards": 4,
    "date": "2026-11-12T23:59:07.000000Z"
@@ -189,7 +189,7 @@
   {
    "user": "pizza_dx",
    "rank": 24,
-   "rps": 3153,
+   "rps": 3125,
    "score": 376,
    "boards": 2,
    "date": "2026-11-11T18:53:52.000000Z"
@@ -197,7 +197,7 @@
   {
    "user": "himazinn",
    "rank": 25,
-   "rps": 4276,
+   "rps": 4402,
    "score": 370,
    "boards": 2,
    "date": "2026-11-17T13:41:41.000000Z"
