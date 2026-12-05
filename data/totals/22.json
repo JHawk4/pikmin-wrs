@@ -30,9 +30,9 @@
    "user": "Bl6AltMzq5Jx4aM",
    "rank": 4,
    "rps": 209264,
-   "score": 370775,
+   "score": 370777,
    "boards": 17,
-   "date": "2026-12-03T12:31:34.000000Z"
+   "date": "2026-12-05T06:05:38.000000Z"
   },
   {
    "user": "mercysnow",
@@ -357,7 +357,7 @@
   {
    "user": "mezasi_pikmin",
    "rank": 45,
-   "rps": 13003,
+   "rps": 12976,
    "score": 370109,
    "boards": 17,
    "date": "2017-12-23T03:43:00.000000Z"
@@ -365,7 +365,7 @@
   {
    "user": "HAPDAP",
    "rank": 46,
-   "rps": 11708,
+   "rps": 11677,
    "score": 370058,
    "boards": 17,
    "date": "2018-06-26T17:47:12.000000Z"
@@ -493,7 +493,7 @@
   {
    "user": "areiku",
    "rank": 62,
-   "rps": 6318,
+   "rps": 6291,
    "score": 220832,
    "boards": 9,
    "date": "2019-11-29T03:31:21.000000Z"
@@ -549,7 +549,7 @@
   {
    "user": "pikminnotoko",
    "rank": 69,
-   "rps": 2703,
+   "rps": 2673,
    "score": 131924,
    "boards": 4,
    "date": "2017-07-24T21:50:00.000000Z"
@@ -747,20 +747,20 @@
    "date": "2025-08-09T07:22:49.000000Z"
   },
   {
-   "user": "sergeant_guy",
+   "user": "H4g1T5uk1",
    "rank": 94,
+   "rps": 711,
+   "score": 48273,
+   "boards": 1,
+   "date": "2026-12-05T01:23:18.000000Z"
+  },
+  {
+   "user": "sergeant_guy",
+   "rank": 95,
    "rps": 276,
    "score": 48272,
    "boards": 1,
    "date": "2024-05-30T18:24:10.000000Z"
-  },
-  {
-   "user": "H4g1T5uk1",
-   "rank": 95,
-   "rps": 580,
-   "score": 48269,
-   "boards": 1,
-   "date": "2026-11-28T17:19:03.000000Z"
   },
   {
    "user": "sanami",
