@@ -1,0 +1,24 @@
+{
+ "rule": 48,
+ "stage": 453,
+ "lower_is_better": false,
+ "posts": [
+  {
+   "id": 20705,
+   "uid": 315535813,
+   "user": "kobachi_no_udon",
+   "score": 372,
+   "rank": 1,
+   "rps": 1213,
+   "console": 4,
+   "difficulty": 1,
+   "date": "2026-12-06T18:47:49.000000Z",
+   "comment": "キンカイをどう早めていくか",
+   "video": "https://youtu.be/tUVyN7i2LG8",
+   "img": "",
+   "team": 0,
+   "certified": false,
+   "trial": false
+  }
+ ]
+}

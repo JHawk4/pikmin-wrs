@@ -1,0 +1,19 @@
+{
+ "rule": 48,
+ "stage": 453,
+ "records": [
+  {
+   "id": 20705,
+   "uid": 315535813,
+   "user": "kobachi_no_udon",
+   "score": 372,
+   "date": "2026-12-06T18:47:49.000000Z",
+   "video": "https://youtu.be/tUVyN7i2LG8",
+   "img": "",
+   "console": 4,
+   "comment": "キンカイをどう早めていくか",
+   "tie": false
+  }
+ ],
+ "lower_is_better": false
+}

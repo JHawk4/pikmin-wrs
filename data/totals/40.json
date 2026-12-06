@@ -91,8 +91,16 @@
    "date": "2026-12-06T02:10:43.000000Z"
   },
   {
-   "user": "Mutou_p2pw",
+   "user": "kobachi_no_udon",
    "rank": 12,
+   "rps": 68727,
+   "score": 6243,
+   "boards": 17,
+   "date": "2026-12-06T18:47:49.000000Z"
+  },
+  {
+   "user": "Mutou_p2pw",
+   "rank": 13,
    "rps": 63851,
    "score": 6223,
    "boards": 17,
@@ -100,19 +108,11 @@
   },
   {
    "user": "Lotus",
-   "rank": 13,
+   "rank": 14,
    "rps": 64381,
    "score": 5902,
    "boards": 18,
    "date": "2026-11-10T04:57:13.000000Z"
-  },
-  {
-   "user": "kobachi_no_udon",
-   "rank": 14,
-   "rps": 67514,
-   "score": 5871,
-   "boards": 16,
-   "date": "2026-12-02T10:31:02.000000Z"
   },
   {
    "user": "HAPDAP",
