@@ -1,5 +1,26 @@
 {
  "rule": 48,
  "stage": 452,
- "posts": []
+ "posts": [
+  {
+   "id": 20707,
+   "user": "Bl6AltMzq5Jx4aM",
+   "score": 494,
+   "date": "2026-12-06T22:48:46.000000Z",
+   "console": 4,
+   "video": "https://youtu.be/T2mzmwzKelc?si=OMUmiEoXn9wrmXU6",
+   "img": "",
+   "comment": "コメントなし"
+  },
+  {
+   "id": 20711,
+   "user": "albut3",
+   "score": 500,
+   "date": "2026-12-07T02:04:59.000000Z",
+   "console": 4,
+   "video": "https://www.youtube.com/watch?v=xLBff0ev5Pw",
+   "img": "",
+   "comment": "セーブポイント"
+  }
+ ]
 }

@@ -2,5 +2,40 @@
  "rule": 48,
  "stage": 452,
  "lower_is_better": false,
- "posts": []
+ "posts": [
+  {
+   "id": 20711,
+   "uid": 315259145,
+   "user": "albut3",
+   "score": 500,
+   "rank": 1,
+   "rps": 1491,
+   "console": 4,
+   "difficulty": 1,
+   "date": "2026-12-07T02:04:59.000000Z",
+   "comment": "セーブポイント",
+   "video": "https://www.youtube.com/watch?v=xLBff0ev5Pw",
+   "img": "",
+   "team": 0,
+   "certified": false,
+   "trial": false
+  },
+  {
+   "id": 20707,
+   "uid": 315570316,
+   "user": "Bl6AltMzq5Jx4aM",
+   "score": 494,
+   "rank": 2,
+   "rps": 1353,
+   "console": 4,
+   "difficulty": 1,
+   "date": "2026-12-06T22:48:46.000000Z",
+   "comment": "コメントなし",
+   "video": "https://youtu.be/T2mzmwzKelc?si=OMUmiEoXn9wrmXU6",
+   "img": "",
+   "team": 0,
+   "certified": false,
+   "trial": false
+  }
+ ]
 }

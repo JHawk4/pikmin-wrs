@@ -1,6 +1,19 @@
 {
  "rule": 48,
  "stage": 452,
- "records": [],
+ "records": [
+  {
+   "id": 20711,
+   "uid": 315259145,
+   "user": "albut3",
+   "score": 500,
+   "date": "2026-12-07T02:04:59.000000Z",
+   "video": "https://www.youtube.com/watch?v=xLBff0ev5Pw",
+   "img": "",
+   "console": 4,
+   "comment": "セーブポイント",
+   "tie": false
+  }
+ ],
  "lower_is_better": false
 }

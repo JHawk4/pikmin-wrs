@@ -3,8 +3,24 @@
  "name": "だれでもダンドリ検定",
  "rows": [
   {
-   "user": "kobachi_no_udon",
+   "user": "albut3",
    "rank": 1,
+   "rps": 31780,
+   "score": 3491,
+   "boards": 11,
+   "date": "2026-12-07T02:04:59.000000Z"
+  },
+  {
+   "user": "Bl6AltMzq5Jx4aM",
+   "rank": 2,
+   "rps": 34176,
+   "score": 3141,
+   "boards": 10,
+   "date": "2026-12-06T22:48:46.000000Z"
+  },
+  {
+   "user": "kobachi_no_udon",
+   "rank": 3,
    "rps": 34607,
    "score": 3027,
    "boards": 10,
@@ -12,7 +28,7 @@
   },
   {
    "user": "96_Leaf",
-   "rank": 2,
+   "rank": 4,
    "rps": 36229,
    "score": 2658,
    "boards": 9,
@@ -20,35 +36,19 @@
   },
   {
    "user": "iid01",
-   "rank": 3,
+   "rank": 5,
    "rps": 32468,
    "score": 2652,
    "boards": 9,
    "date": "2026-11-23T12:58:19.000000Z"
   },
   {
-   "user": "Bl6AltMzq5Jx4aM",
-   "rank": 4,
-   "rps": 32823,
-   "score": 2647,
-   "boards": 9,
-   "date": "2026-12-06T04:00:24.000000Z"
-  },
-  {
    "user": "spark573",
-   "rank": 5,
+   "rank": 6,
    "rps": 28663,
    "score": 2643,
    "boards": 9,
    "date": "2026-11-29T14:28:25.000000Z"
-  },
-  {
-   "user": "albut3",
-   "rank": 6,
-   "rps": 29076,
-   "score": 2625,
-   "boards": 9,
-   "date": "2026-11-27T18:35:02.000000Z"
   },
   {
    "user": "yukimi",

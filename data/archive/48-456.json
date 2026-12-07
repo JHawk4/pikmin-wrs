@@ -1,5 +1,16 @@
 {
  "rule": 48,
  "stage": 456,
- "posts": []
+ "posts": [
+  {
+   "id": 20709,
+   "user": "albut3",
+   "score": 366,
+   "date": "2026-12-07T02:02:59.000000Z",
+   "console": 4,
+   "video": "https://www.youtube.com/watch?v=D6JtyX31lQM",
+   "img": "",
+   "comment": "とりあえず3分ね"
+  }
+ ]
 }
