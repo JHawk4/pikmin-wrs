@@ -13,6 +13,18 @@
    "console": 4,
    "comment": "仮なのでわんコマンドなしです",
    "tie": false
+  },
+  {
+   "id": 20741,
+   "uid": 315109432,
+   "user": "kobachi_no_udon",
+   "score": 362,
+   "date": "2026-12-08T13:11:41.000000Z",
+   "video": "https://youtu.be/y9BEzazI9RQ",
+   "img": "",
+   "console": 4,
+   "comment": "ルートわからない系ステージ",
+   "tie": false
   }
  ],
  "lower_is_better": false

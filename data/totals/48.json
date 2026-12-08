@@ -3,184 +3,192 @@
  "name": "だれでもダンドリ検定",
  "rows": [
   {
-   "user": "albut3",
+   "user": "kobachi_no_udon",
    "rank": 1,
-   "rps": 32801,
+   "rps": 39710,
+   "score": 3896,
+   "boards": 12,
+   "date": "2026-12-08T13:11:41.000000Z"
+  },
+  {
+   "user": "albut3",
+   "rank": 2,
+   "rps": 34421,
    "score": 3735,
    "boards": 12,
    "date": "2026-12-07T17:38:03.000000Z"
   },
   {
-   "user": "kobachi_no_udon",
-   "rank": 2,
-   "rps": 36277,
-   "score": 3534,
+   "user": "96_Leaf",
+   "rank": 3,
+   "rps": 40819,
+   "score": 3601,
    "boards": 11,
-   "date": "2026-12-07T14:12:47.000000Z"
+   "date": "2026-12-08T16:58:26.000000Z"
   },
   {
    "user": "Bl6AltMzq5Jx4aM",
-   "rank": 3,
-   "rps": 35399,
+   "rank": 4,
+   "rps": 37066,
    "score": 3509,
    "boards": 11,
    "date": "2026-12-07T13:05:34.000000Z"
   },
   {
-   "user": "96_Leaf",
-   "rank": 4,
-   "rps": 37864,
-   "score": 3165,
+   "user": "Super_Sonic_WINGs",
+   "rank": 5,
+   "rps": 16854,
+   "score": 3316,
+   "boards": 11,
+   "date": "2026-12-08T15:56:13.000000Z"
+  },
+  {
+   "user": "yukimi",
+   "rank": 6,
+   "rps": 23476,
+   "score": 3075,
    "boards": 10,
-   "date": "2026-12-07T18:03:07.000000Z"
+   "date": "2026-12-08T10:26:17.000000Z"
   },
   {
    "user": "iid01",
-   "rank": 5,
-   "rps": 32222,
+   "rank": 7,
+   "rps": 33398,
    "score": 2652,
    "boards": 9,
    "date": "2026-11-23T12:58:19.000000Z"
   },
   {
    "user": "spark573",
-   "rank": 6,
-   "rps": 28467,
+   "rank": 8,
+   "rps": 29529,
    "score": 2643,
    "boards": 9,
    "date": "2026-11-29T14:28:25.000000Z"
   },
   {
-   "user": "yukimi",
-   "rank": 7,
-   "rps": 19024,
-   "score": 2423,
-   "boards": 8,
-   "date": "2026-11-28T10:08:54.000000Z"
-  },
-  {
    "user": "koppacha",
-   "rank": 8,
-   "rps": 16010,
+   "rank": 9,
+   "rps": 16372,
    "score": 2412,
    "boards": 9,
    "date": "2026-11-29T13:55:15.000000Z"
   },
   {
    "user": "6harapikumin",
-   "rank": 9,
-   "rps": 16095,
+   "rank": 10,
+   "rps": 16300,
    "score": 2410,
    "boards": 9,
    "date": "2026-11-15T14:08:41.000000Z"
   },
   {
    "user": "SaSa_Nae",
-   "rank": 10,
-   "rps": 21920,
+   "rank": 11,
+   "rps": 22865,
    "score": 2142,
    "boards": 7,
    "date": "2026-12-04T15:05:27.000000Z"
   },
   {
    "user": "Mutou_p2pw",
-   "rank": 11,
-   "rps": 17517,
+   "rank": 12,
+   "rps": 18092,
    "score": 2092,
    "boards": 7,
    "date": "2026-11-30T10:34:13.000000Z"
   },
   {
    "user": "hocotate",
-   "rank": 12,
-   "rps": 12088,
+   "rank": 13,
+   "rps": 12172,
    "score": 1944,
    "boards": 7,
    "date": "2026-12-01T09:52:38.000000Z"
   },
   {
    "user": "mercysnow",
-   "rank": 13,
-   "rps": 23667,
+   "rank": 14,
+   "rps": 24139,
    "score": 1629,
    "boards": 6,
    "date": "2026-11-16T11:56:06.000000Z"
   },
   {
    "user": "toripoppo0307",
-   "rank": 14,
-   "rps": 15172,
+   "rank": 15,
+   "rps": 15458,
    "score": 1523,
    "boards": 6,
    "date": "2026-11-13T23:59:32.000000Z"
   },
   {
    "user": "SiroganeRuby",
-   "rank": 15,
-   "rps": 4308,
+   "rank": 16,
+   "rps": 4199,
    "score": 1090,
    "boards": 3,
    "date": "2026-12-04T02:30:36.000000Z"
   },
   {
    "user": "sirogane",
-   "rank": 16,
-   "rps": 6855,
+   "rank": 17,
+   "rps": 6775,
    "score": 1086,
    "boards": 5,
    "date": "2026-11-04T15:04:20.000000Z"
   },
   {
    "user": "April_lapispik",
-   "rank": 17,
-   "rps": 4620,
+   "rank": 18,
+   "rps": 4697,
    "score": 854,
    "boards": 3,
    "date": "2026-11-15T04:17:52.000000Z"
   },
   {
    "user": "pikitto",
-   "rank": 18,
-   "rps": 8377,
+   "rank": 19,
+   "rps": 8434,
    "score": 818,
    "boards": 4,
    "date": "2026-11-12T23:59:07.000000Z"
   },
   {
    "user": "shiragawatanuki",
-   "rank": 19,
-   "rps": 5496,
+   "rank": 20,
+   "rps": 5593,
    "score": 799,
    "boards": 3,
    "date": "2026-11-13T16:10:11.000000Z"
   },
   {
    "user": "bi-guruken",
-   "rank": 20,
-   "rps": 4189,
+   "rank": 21,
+   "rps": 4099,
    "score": 680,
    "boards": 3,
    "date": "2026-11-06T05:56:56.000000Z"
   },
   {
    "user": "kirichaaaaaaaan",
-   "rank": 21,
-   "rps": 8417,
+   "rank": 22,
+   "rps": 8736,
    "score": 564,
    "boards": 2,
    "date": "2026-11-28T12:32:04.000000Z"
   },
   {
    "user": "Abebe0311",
-   "rank": 22,
-   "rps": 3813,
+   "rank": 23,
+   "rps": 3958,
    "score": 525,
    "boards": 2,
    "date": "2026-11-12T06:48:07.000000Z"
   },
   {
    "user": "Lotus",
-   "rank": 23,
+   "rank": 24,
    "rps": 5383,
    "score": 412,
    "boards": 2,
@@ -188,31 +196,31 @@
   },
   {
    "user": "pizza_dx",
-   "rank": 24,
-   "rps": 3089,
+   "rank": 25,
+   "rps": 2982,
    "score": 376,
    "boards": 2,
    "date": "2026-11-11T18:53:52.000000Z"
   },
   {
    "user": "himazinn",
-   "rank": 25,
-   "rps": 4343,
+   "rank": 26,
+   "rps": 4652,
    "score": 370,
    "boards": 2,
    "date": "2026-11-17T13:41:41.000000Z"
   },
   {
    "user": "wnsrn8650",
-   "rank": 26,
-   "rps": 2201,
+   "rank": 27,
+   "rps": 2302,
    "score": 364,
    "boards": 1,
    "date": "2026-11-17T09:06:11.000000Z"
   },
   {
    "user": "13101575",
-   "rank": 27,
+   "rank": 28,
    "rps": 2335,
    "score": 203,
    "boards": 1,
