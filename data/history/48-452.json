@@ -13,6 +13,30 @@
    "console": 4,
    "comment": "セーブポイント",
    "tie": false
+  },
+  {
+   "id": 20720,
+   "uid": 315361311,
+   "user": "kobachi_no_udon",
+   "score": 507,
+   "date": "2026-12-07T14:12:47.000000Z",
+   "video": "https://youtu.be/8hEdkVTWgps",
+   "img": "",
+   "console": 4,
+   "comment": "すべすべスイカ",
+   "tie": false
+  },
+  {
+   "id": 20724,
+   "uid": 315080418,
+   "user": "96_Leaf",
+   "score": 507,
+   "date": "2026-12-07T18:03:07.000000Z",
+   "video": "https://youtu.be/lk62Ghr7sw0",
+   "img": "20261208-030307-6829069974.jpg",
+   "console": 4,
+   "comment": "急か急かの庭",
+   "tie": true
   }
  ],
  "lower_is_better": false

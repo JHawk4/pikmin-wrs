@@ -1,6 +1,19 @@
 {
  "rule": 48,
  "stage": 454,
- "records": [],
+ "records": [
+  {
+   "id": 20717,
+   "uid": 315735048,
+   "user": "Bl6AltMzq5Jx4aM",
+   "score": 358,
+   "date": "2026-12-07T13:05:34.000000Z",
+   "video": "https://youtu.be/iUE7ugZVGg4?si=uRKbSCJJzFqSEY14",
+   "img": "",
+   "console": 4,
+   "comment": "仮なのでわんコマンドなしです",
+   "tie": false
+  }
+ ],
  "lower_is_better": false
 }
