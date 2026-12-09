@@ -3,41 +3,41 @@
  "name": "だれでもダンドリ検定",
  "rows": [
   {
-   "user": "kobachi_no_udon",
+   "user": "96_Leaf",
    "rank": 1,
-   "rps": 39710,
+   "rps": 44001,
+   "score": 4321,
+   "boards": 13,
+   "date": "2026-12-08T19:25:42.000000Z"
+  },
+  {
+   "user": "kobachi_no_udon",
+   "rank": 2,
+   "rps": 40159,
    "score": 3896,
    "boards": 12,
    "date": "2026-12-08T13:11:41.000000Z"
   },
   {
    "user": "albut3",
-   "rank": 2,
+   "rank": 3,
    "rps": 34421,
    "score": 3735,
    "boards": 12,
    "date": "2026-12-07T17:38:03.000000Z"
   },
   {
-   "user": "96_Leaf",
-   "rank": 3,
-   "rps": 40819,
-   "score": 3601,
-   "boards": 11,
-   "date": "2026-12-08T16:58:26.000000Z"
-  },
-  {
    "user": "Bl6AltMzq5Jx4aM",
    "rank": 4,
-   "rps": 37066,
-   "score": 3509,
+   "rps": 37787,
+   "score": 3513,
    "boards": 11,
-   "date": "2026-12-07T13:05:34.000000Z"
+   "date": "2026-12-09T09:53:26.000000Z"
   },
   {
    "user": "Super_Sonic_WINGs",
    "rank": 5,
-   "rps": 16854,
+   "rps": 17055,
    "score": 3316,
    "boards": 11,
    "date": "2026-12-08T15:56:13.000000Z"
@@ -163,8 +163,16 @@
    "date": "2026-11-13T16:10:11.000000Z"
   },
   {
-   "user": "bi-guruken",
+   "user": "wnsrn8650",
    "rank": 21,
+   "rps": 4091,
+   "score": 719,
+   "boards": 2,
+   "date": "2026-12-09T07:13:36.000000Z"
+  },
+  {
+   "user": "bi-guruken",
+   "rank": 22,
    "rps": 4099,
    "score": 680,
    "boards": 3,
@@ -172,7 +180,7 @@
   },
   {
    "user": "kirichaaaaaaaan",
-   "rank": 22,
+   "rank": 23,
    "rps": 8736,
    "score": 564,
    "boards": 2,
@@ -180,7 +188,7 @@
   },
   {
    "user": "Abebe0311",
-   "rank": 23,
+   "rank": 24,
    "rps": 3958,
    "score": 525,
    "boards": 2,
@@ -188,7 +196,7 @@
   },
   {
    "user": "Lotus",
-   "rank": 24,
+   "rank": 25,
    "rps": 5383,
    "score": 412,
    "boards": 2,
@@ -196,7 +204,7 @@
   },
   {
    "user": "pizza_dx",
-   "rank": 25,
+   "rank": 26,
    "rps": 2982,
    "score": 376,
    "boards": 2,
@@ -204,19 +212,11 @@
   },
   {
    "user": "himazinn",
-   "rank": 26,
+   "rank": 27,
    "rps": 4652,
    "score": 370,
    "boards": 2,
    "date": "2026-11-17T13:41:41.000000Z"
-  },
-  {
-   "user": "wnsrn8650",
-   "rank": 27,
-   "rps": 2302,
-   "score": 364,
-   "boards": 1,
-   "date": "2026-11-17T09:06:11.000000Z"
   },
   {
    "user": "13101575",

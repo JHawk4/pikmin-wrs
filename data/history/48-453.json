@@ -13,6 +13,18 @@
    "console": 4,
    "comment": "キンカイをどう早めていくか",
    "tie": false
+  },
+  {
+   "id": 20767,
+   "uid": 315024641,
+   "user": "96_Leaf",
+   "score": 372,
+   "date": "2026-12-08T19:14:19.000000Z",
+   "video": "https://youtu.be/W2rWBvx7R7c",
+   "img": "20261209-041419-9361536591.jpg",
+   "console": 4,
+   "comment": "急か急か冷蔵庫",
+   "tie": true
   }
  ],
  "lower_is_better": false
