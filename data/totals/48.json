@@ -5,7 +5,7 @@
   {
    "user": "96_Leaf",
    "rank": 1,
-   "rps": 44764,
+   "rps": 45366,
    "score": 4322,
    "boards": 13,
    "date": "2026-12-09T17:54:41.000000Z"
@@ -13,55 +13,55 @@
   {
    "user": "kobachi_no_udon",
    "rank": 2,
-   "rps": 40179,
+   "rps": 40443,
    "score": 3896,
    "boards": 12,
    "date": "2026-12-08T13:11:41.000000Z"
   },
   {
-   "user": "albut3",
+   "user": "Bl6AltMzq5Jx4aM",
    "rank": 3,
-   "rps": 34930,
-   "score": 3769,
+   "rps": 40196,
+   "score": 3887,
    "boards": 12,
-   "date": "2026-12-09T15:50:22.000000Z"
+   "date": "2026-12-10T13:42:33.000000Z"
   },
   {
-   "user": "Bl6AltMzq5Jx4aM",
+   "user": "albut3",
    "rank": 4,
-   "rps": 38179,
-   "score": 3521,
-   "boards": 11,
-   "date": "2026-12-10T00:28:57.000000Z"
+   "rps": 35943,
+   "score": 3777,
+   "boards": 12,
+   "date": "2026-12-10T16:50:20.000000Z"
   },
   {
    "user": "Super_Sonic_WINGs",
    "rank": 5,
-   "rps": 17254,
+   "rps": 17331,
    "score": 3316,
    "boards": 11,
    "date": "2026-12-08T15:56:13.000000Z"
   },
   {
-   "user": "yukimi",
+   "user": "iid01",
    "rank": 6,
-   "rps": 23525,
+   "rps": 36126,
+   "score": 3160,
+   "boards": 10,
+   "date": "2026-12-10T13:53:57.000000Z"
+  },
+  {
+   "user": "yukimi",
+   "rank": 7,
+   "rps": 23533,
    "score": 3075,
    "boards": 10,
    "date": "2026-12-08T10:26:17.000000Z"
   },
   {
-   "user": "iid01",
-   "rank": 7,
-   "rps": 33398,
-   "score": 2652,
-   "boards": 9,
-   "date": "2026-11-23T12:58:19.000000Z"
-  },
-  {
    "user": "SaSa_Nae",
    "rank": 8,
-   "rps": 24840,
+   "rps": 24713,
    "score": 2646,
    "boards": 8,
    "date": "2026-12-09T15:42:47.000000Z"
@@ -107,8 +107,16 @@
    "date": "2026-12-01T09:52:38.000000Z"
   },
   {
-   "user": "mercysnow",
+   "user": "pikitto",
    "rank": 14,
+   "rps": 12240,
+   "score": 1693,
+   "boards": 6,
+   "date": "2026-12-10T08:08:03.000000Z"
+  },
+  {
+   "user": "mercysnow",
+   "rank": 15,
    "rps": 24139,
    "score": 1629,
    "boards": 6,
@@ -116,24 +124,16 @@
   },
   {
    "user": "toripoppo0307",
-   "rank": 15,
+   "rank": 16,
    "rps": 15458,
    "score": 1523,
    "boards": 6,
    "date": "2026-11-13T23:59:32.000000Z"
   },
   {
-   "user": "pikitto",
-   "rank": 16,
-   "rps": 10409,
-   "score": 1322,
-   "boards": 5,
-   "date": "2026-12-09T15:48:06.000000Z"
-  },
-  {
    "user": "wnsrn8650",
    "rank": 17,
-   "rps": 7034,
+   "rps": 7112,
    "score": 1301,
    "boards": 4,
    "date": "2026-12-10T02:14:19.000000Z"

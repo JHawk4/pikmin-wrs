@@ -61,6 +61,30 @@
    "console": 4,
    "comment": "ペダルあんち",
    "tie": true
+  },
+  {
+   "id": 20790,
+   "uid": 315047930,
+   "user": "iid01",
+   "score": 508,
+   "date": "2026-12-10T13:53:57.000000Z",
+   "video": "https://www.youtube.com/watch?v=9H8bqiM9Y2c",
+   "img": "",
+   "console": 4,
+   "comment": "コメントなし",
+   "tie": true
+  },
+  {
+   "id": 20792,
+   "uid": 315240981,
+   "user": "albut3",
+   "score": 508,
+   "date": "2026-12-10T16:50:20.000000Z",
+   "video": "https://www.youtube.com/watch?v=mrK0-wub6k4",
+   "img": "",
+   "console": 4,
+   "comment": "フリーピクミン現象やめてね",
+   "tie": true
   }
  ],
  "lower_is_better": false
