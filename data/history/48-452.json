@@ -49,6 +49,18 @@
    "console": 4,
    "comment": "ペダル始めました",
    "tie": false
+  },
+  {
+   "id": 20781,
+   "uid": 315375972,
+   "user": "96_Leaf",
+   "score": 508,
+   "date": "2026-12-09T17:54:41.000000Z",
+   "video": "https://youtu.be/Voj4xB-2cA4",
+   "img": "20261210-025404-6402660547.jpg",
+   "console": 4,
+   "comment": "ペダルあんち",
+   "tie": true
   }
  ],
  "lower_is_better": false
