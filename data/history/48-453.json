@@ -25,6 +25,18 @@
    "console": 4,
    "comment": "急か急か冷蔵庫",
    "tie": true
+  },
+  {
+   "id": 20799,
+   "uid": 315987962,
+   "user": "iid01",
+   "score": 374,
+   "date": "2026-12-11T16:24:21.000000Z",
+   "video": "https://www.youtube.com/watch?v=wq8TTlc_Ay4",
+   "img": "",
+   "console": 4,
+   "comment": "コメントなし",
+   "tie": false
   }
  ],
  "lower_is_better": false
