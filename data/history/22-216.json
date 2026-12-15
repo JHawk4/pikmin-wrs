@@ -204,6 +204,18 @@
    "console": 2,
    "comment": "挑戦状2025",
    "tie": false
+  },
+  {
+   "id": 20834,
+   "uid": 315368632,
+   "user": "Gorei_50",
+   "score": 6005,
+   "date": "2026-12-14T14:41:58.000000Z",
+   "video": "https://youtu.be/CUv_JsVenjI",
+   "img": "",
+   "console": 2,
+   "comment": "悔いの残るプレイ",
+   "tie": false
   }
  ],
  "lower_is_better": false,
