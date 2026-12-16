@@ -5,7 +5,7 @@
   {
    "user": "96_Leaf",
    "rank": 1,
-   "rps": 46538,
+   "rps": 46689,
    "score": 4322,
    "boards": 13,
    "date": "2026-12-09T17:54:41.000000Z"
@@ -13,39 +13,39 @@
   {
    "user": "Bl6AltMzq5Jx4aM",
    "rank": 2,
-   "rps": 43224,
+   "rps": 43811,
    "score": 4139,
    "boards": 13,
    "date": "2026-12-12T13:40:22.000000Z"
   },
   {
-   "user": "kobachi_no_udon",
+   "user": "iid01",
    "rank": 3,
-   "rps": 41518,
+   "rps": 42643,
+   "score": 3905,
+   "boards": 12,
+   "date": "2026-12-16T09:39:20.000000Z"
+  },
+  {
+   "user": "kobachi_no_udon",
+   "rank": 4,
+   "rps": 41678,
    "score": 3896,
    "boards": 12,
    "date": "2026-12-08T13:11:41.000000Z"
   },
   {
    "user": "albut3",
-   "rank": 4,
-   "rps": 36310,
+   "rank": 5,
+   "rps": 36492,
    "score": 3777,
    "boards": 12,
    "date": "2026-12-10T16:50:20.000000Z"
   },
   {
-   "user": "iid01",
-   "rank": 5,
-   "rps": 39949,
-   "score": 3534,
-   "boards": 11,
-   "date": "2026-12-11T16:24:21.000000Z"
-  },
-  {
    "user": "yukimi",
    "rank": 6,
-   "rps": 25741,
+   "rps": 25909,
    "score": 3440,
    "boards": 11,
    "date": "2026-12-13T08:24:29.000000Z"
@@ -53,7 +53,7 @@
   {
    "user": "SaSa_Nae",
    "rank": 7,
-   "rps": 29449,
+   "rps": 29618,
    "score": 3379,
    "boards": 10,
    "date": "2026-12-16T01:11:13.000000Z"
@@ -61,26 +61,26 @@
   {
    "user": "Super_Sonic_WINGs",
    "rank": 8,
-   "rps": 18617,
+   "rps": 18690,
    "score": 3363,
    "boards": 11,
    "date": "2026-12-16T06:47:05.000000Z"
   },
   {
+   "user": "hocotate",
+   "rank": 8,
+   "rps": 19469,
+   "score": 3363,
+   "boards": 11,
+   "date": "2026-12-16T15:32:40.000000Z"
+  },
+  {
    "user": "koppacha",
-   "rank": 9,
+   "rank": 10,
    "rps": 19366,
    "score": 3247,
    "boards": 11,
    "date": "2026-12-12T09:37:08.000000Z"
-  },
-  {
-   "user": "hocotate",
-   "rank": 10,
-   "rps": 15986,
-   "score": 2790,
-   "boards": 9,
-   "date": "2026-12-12T12:57:53.000000Z"
   },
   {
    "user": "spark573",
@@ -133,7 +133,7 @@
   {
    "user": "wnsrn8650",
    "rank": 17,
-   "rps": 7299,
+   "rps": 7344,
    "score": 1301,
    "boards": 4,
    "date": "2026-12-10T02:14:19.000000Z"
