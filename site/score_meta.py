@@ -25,12 +25,22 @@ P3_RULES = {31, 32, 34, 36}
 # Pikmin 4: 1 point per remaining second.
 P4_RULES = {41, 44, 48}
 
+# Categories always scored in points, whatever the stage's own display says.
+# The Dandori Exam reuses the Sage Leaf stage 426 (a time board) for points.
+POINTS_RULES = {48}
+
 # Pikmin 1 Max Score Time Attack: 1 point per remaining second, ranked by time used.
 TIME_ATTACK_RULES = {11}
 
 # Trial of the Sage Leaf time limits (seconds), stages 419-428.
 SAGE_LIMITS = {419: 240, 420: 360, 421: 300, 422: 420, 423: 420,
                424: 240, 425: 60, 426: 240, 427: 300, 428: 300}
+
+
+def display(rule, stage):
+    """How a board's scores read: "int" points, "time" seconds left,
+    "speedrun" seconds used."""
+    return "int" if rule in POINTS_RULES else (stage or {}).get("display")
 
 
 def bonus_rate(rule, sid):

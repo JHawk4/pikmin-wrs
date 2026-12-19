@@ -162,8 +162,10 @@ def norm_post(p: dict) -> dict:
 
 
 def board_path(rule: int, stage: int) -> str:
-    # Dandori Exam (48) stages only live at /stage/<id>
-    return f"stage/{stage}" if rule == 48 else f"stage/{stage}/0/{rule}"
+    # Always name the rule: a stage can sit in two categories with a separate
+    # board in each (Dandori Exam 48 reuses stages 403, 408 and 426), and the
+    # bare /stage/<id> only ever gives the stage's home category.
+    return f"stage/{stage}/0/{rule}"
 
 
 def lower_is_better(posts: list[dict]) -> bool:
@@ -244,7 +246,7 @@ def sync():
             if not b or not b.get("info"):
                 print(f"  ! board {rule}/{sid} missing")
                 continue
-            if rule != 48 and int(b.get("rule") or 0) != rule:
+            if int(b.get("rule") or 0) != rule:
                 print(f"  ! board {rule}/{sid} returned rule {b.get('rule')}; skipped")
                 continue
             users.update({u["userId"]: u["name"] for u in b.get("users", [])})

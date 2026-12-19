@@ -3,14 +3,39 @@
  "stage": 403,
  "records": [
   {
-   "id": 19629,
-   "uid": 315422392,
-   "user": "mercysnow",
-   "score": 555,
-   "date": "2026-06-29T10:55:17.000000Z",
-   "video": "https://youtu.be/m8ECzSpQYRw?si=Kk1eRXDrdXU8w7VM",
+   "id": 20584,
+   "uid": 315853320,
+   "user": "albut3",
+   "score": 524,
+   "date": "2026-11-15T06:13:04.000000Z",
+   "video": "",
+   "img": "20261115-151304-5719366035.png",
+   "console": 4,
+   "comment": "認定記録です。わんコマンドはなしです",
+   "tie": false
+  },
+  {
+   "id": 20590,
+   "uid": 315873209,
+   "user": "iid01",
+   "score": 532,
+   "date": "2026-11-15T11:32:58.000000Z",
+   "video": "https://www.youtube.com/watch?v=KgRL57eDmXE",
+   "img": "",
    "console": 4,
    "comment": "コメントなし",
+   "tie": false
+  },
+  {
+   "id": 20656,
+   "uid": 315516118,
+   "user": "kobachi_no_udon",
+   "score": 541,
+   "date": "2026-11-28T17:58:57.000000Z",
+   "video": "https://youtu.be/EAqs43NiRbw",
+   "img": "",
+   "console": 4,
+   "comment": "ありがとう　すの～様",
    "tie": false
   }
  ],

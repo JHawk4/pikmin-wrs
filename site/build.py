@@ -294,7 +294,7 @@ def score_views(score, rule, sid):
     """(points text|None, time used text|None, time left text|None).
     points is None when the score itself is a time."""
     st = stages.get(sid) or {}
-    disp = st.get("display")
+    disp = score_meta.display(rule, st)
     limit = LIMIT_FIX.get(sid) or score_meta.time_limit(sid, st)
     if disp == "speedrun":
         return None, mmss(score), (mmss(limit - score) if limit else None)
@@ -312,7 +312,7 @@ def main_measure(rule, sid):
     """Which column a board is ranked by: 's' score, 'u' time used, 'l' time left."""
     if rule in score_meta.TIME_ATTACK_RULES:
         return "u"
-    disp = (stages.get(sid) or {}).get("display")
+    disp = score_meta.display(rule, stages.get(sid) or {})
     # time-ranked boards show time used as the headline figure
     return {"speedrun": "u", "time": "u"}.get(disp, "s")
 
@@ -590,7 +590,7 @@ def write(lang, rel, content):
 
 def pik5_url(key, t: T):
     r, s = key.split("-")
-    return f"{PIK5}/{t.lang}/stage/{s}" if r == "48" else f"{PIK5}/{t.lang}/stage/{s}/0/{r}"
+    return f"{PIK5}/{t.lang}/stage/{s}/0/{r}"
 
 
 def board_tabs(t: T, key, active, pre):
