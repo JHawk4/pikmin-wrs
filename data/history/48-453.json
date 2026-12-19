@@ -37,6 +37,18 @@
    "console": 4,
    "comment": "コメントなし",
    "tie": false
+  },
+  {
+   "id": 20908,
+   "uid": 315506147,
+   "user": "96_Leaf",
+   "score": 374,
+   "date": "2026-12-19T11:21:22.000000Z",
+   "video": "https://youtu.be/6ayrfyHL_J8",
+   "img": "20261219-202122-5106547904.jpg",
+   "console": 4,
+   "comment": "そろそろ金塊がアボカドを追い越しそう",
+   "tie": true
   }
  ],
  "lower_is_better": false
