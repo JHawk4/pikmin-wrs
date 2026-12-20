@@ -5,7 +5,7 @@
   {
    "user": "Bl6AltMzq5Jx4aM",
    "rank": 1,
-   "rps": 206070,
+   "rps": 204893,
    "score": 15779,
    "boards": 41,
    "date": "2026-12-19T00:24:28.000000Z"
@@ -13,7 +13,7 @@
   {
    "user": "albut3",
    "rank": 2,
-   "rps": 147092,
+   "rps": 145954,
    "score": 12895,
    "boards": 31,
    "date": "2026-12-18T19:18:16.000000Z"
@@ -37,7 +37,7 @@
   {
    "user": "wnsrn8650",
    "rank": 5,
-   "rps": 96670,
+   "rps": 96702,
    "score": 10015,
    "boards": 27,
    "date": "2026-12-10T02:14:19.000000Z"
@@ -69,7 +69,7 @@
   {
    "user": "mercysnow",
    "rank": 9,
-   "rps": 119652,
+   "rps": 118492,
    "score": 7594,
    "boards": 18,
    "date": "2026-11-16T11:56:06.000000Z"
@@ -101,7 +101,7 @@
   {
    "user": "hocotate",
    "rank": 13,
-   "rps": 37518,
+   "rps": 37549,
    "score": 6601,
    "boards": 20,
    "date": "2026-12-16T15:32:40.000000Z"
@@ -237,7 +237,7 @@
   {
    "user": "Super_Sonic_WINGs",
    "rank": 30,
-   "rps": 20927,
+   "rps": 20958,
    "score": 3967,
    "boards": 12,
    "date": "2026-12-16T22:33:39.000000Z"
@@ -398,9 +398,9 @@
    "user": "Gorei_50",
    "rank": 50,
    "rps": 33492,
-   "score": 1899,
+   "score": 1900,
    "boards": 4,
-   "date": "2026-11-21T06:13:42.000000Z"
+   "date": "2026-12-20T11:26:11.000000Z"
   },
   {
    "user": "katsun",
@@ -443,8 +443,16 @@
    "date": "2023-12-09T15:46:03.000000Z"
   },
   {
-   "user": "sugarsugarlun",
+   "user": "kirichaaaaaaaan",
    "rank": 56,
+   "rps": 16537,
+   "score": 1548,
+   "boards": 5,
+   "date": "2026-12-20T11:09:57.000000Z"
+  },
+  {
+   "user": "sugarsugarlun",
+   "rank": 57,
    "rps": 5371,
    "score": 1494,
    "boards": 5,
@@ -452,19 +460,11 @@
   },
   {
    "user": "Moony",
-   "rank": 57,
+   "rank": 58,
    "rps": 18787,
    "score": 1394,
    "boards": 4,
    "date": "2023-11-18T08:35:08.000000Z"
-  },
-  {
-   "user": "kirichaaaaaaaan",
-   "rank": 58,
-   "rps": 14243,
-   "score": 1294,
-   "boards": 4,
-   "date": "2026-12-13T07:16:07.000000Z"
   },
   {
    "user": "alpha_0630",

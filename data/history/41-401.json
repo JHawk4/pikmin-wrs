@@ -225,6 +225,18 @@
    "console": 4,
    "comment": "コメントなし",
    "tie": true
+  },
+  {
+   "id": 20934,
+   "uid": 315267617,
+   "user": "Gorei_50",
+   "score": 364,
+   "date": "2026-12-20T11:26:11.000000Z",
+   "video": "https://youtu.be/BYj-1zQp1Wk",
+   "img": "",
+   "console": 4,
+   "comment": "真の養成完了",
+   "tie": false
   }
  ],
  "lower_is_better": false,

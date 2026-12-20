@@ -5,7 +5,7 @@
   {
    "user": "albut3",
    "rank": 1,
-   "rps": 42026,
+   "rps": 42048,
    "score": 4520,
    "boards": 14,
    "date": "2026-12-18T19:18:16.000000Z"
@@ -21,7 +21,7 @@
   {
    "user": "Bl6AltMzq5Jx4aM",
    "rank": 3,
-   "rps": 44117,
+   "rps": 44100,
    "score": 4139,
    "boards": 13,
    "date": "2026-12-12T13:40:22.000000Z"
@@ -29,7 +29,7 @@
   {
    "user": "Super_Sonic_WINGs",
    "rank": 4,
-   "rps": 20927,
+   "rps": 20958,
    "score": 3967,
    "boards": 12,
    "date": "2026-12-16T22:33:39.000000Z"
@@ -69,7 +69,7 @@
   {
    "user": "hocotate",
    "rank": 9,
-   "rps": 19169,
+   "rps": 19200,
    "score": 3363,
    "boards": 11,
    "date": "2026-12-16T15:32:40.000000Z"
@@ -131,8 +131,16 @@
    "date": "2026-11-16T11:56:06.000000Z"
   },
   {
-   "user": "toripoppo0307",
+   "user": "kirichaaaaaaaan",
    "rank": 17,
+   "rps": 16537,
+   "score": 1548,
+   "boards": 5,
+   "date": "2026-12-20T11:09:57.000000Z"
+  },
+  {
+   "user": "toripoppo0307",
+   "rank": 18,
    "rps": 15095,
    "score": 1523,
    "boards": 6,
@@ -140,19 +148,11 @@
   },
   {
    "user": "wnsrn8650",
-   "rank": 18,
-   "rps": 7138,
+   "rank": 19,
+   "rps": 7170,
    "score": 1301,
    "boards": 4,
    "date": "2026-12-10T02:14:19.000000Z"
-  },
-  {
-   "user": "kirichaaaaaaaan",
-   "rank": 19,
-   "rps": 14243,
-   "score": 1294,
-   "boards": 4,
-   "date": "2026-12-13T07:16:07.000000Z"
   },
   {
    "user": "SiroganeRuby",
