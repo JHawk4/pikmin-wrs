@@ -61,6 +61,18 @@
    "console": 4,
    "comment": "コメントなし",
    "tie": true
+  },
+  {
+   "id": 20935,
+   "uid": 315692860,
+   "user": "Bl6AltMzq5Jx4aM",
+   "score": 372,
+   "date": "2026-12-20T13:20:48.000000Z",
+   "video": "https://youtu.be/EoTcDbtAFGo?si=4p8amytipsLjNYYx",
+   "img": "",
+   "console": 4,
+   "comment": "再受検前に出しました",
+   "tie": false
   }
  ],
  "lower_is_better": false
