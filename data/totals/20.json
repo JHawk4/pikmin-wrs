@@ -365,7 +365,7 @@
   {
    "user": "HAPDAP",
    "rank": 46,
-   "rps": 20885,
+   "rps": 20849,
    "score": 699666,
    "boards": 30,
    "date": "2018-07-13T18:35:18.000000Z"
@@ -373,7 +373,7 @@
   {
    "user": "Tizimi77777",
    "rank": 47,
-   "rps": 17701,
+   "rps": 17682,
    "score": 699227,
    "boards": 30,
    "date": "2024-10-05T06:00:59.000000Z"
@@ -389,7 +389,7 @@
   {
    "user": "YT7GyX7X6SN2S8v",
    "rank": 49,
-   "rps": 17622,
+   "rps": 17591,
    "score": 699123,
    "boards": 30,
    "date": "2020-11-06T22:52:20.000000Z"
@@ -397,7 +397,7 @@
   {
    "user": "shinya_",
    "rank": 50,
-   "rps": 14152,
+   "rps": 14126,
    "score": 699024,
    "boards": 30,
    "date": "2012-11-07T06:00:00.000000Z"
@@ -405,7 +405,7 @@
   {
    "user": "parareru",
    "rank": 51,
-   "rps": 13951,
+   "rps": 13924,
    "score": 698912,
    "boards": 30,
    "date": "2026-12-20T07:19:19.000000Z"
@@ -413,7 +413,7 @@
   {
    "user": "DRAFIX",
    "rank": 52,
-   "rps": 14094,
+   "rps": 14071,
    "score": 698752,
    "boards": 30,
    "date": "2015-02-17T06:00:00.000000Z"
@@ -421,7 +421,7 @@
   {
    "user": "yuibitchi",
    "rank": 53,
-   "rps": 14921,
+   "rps": 14906,
    "score": 698728,
    "boards": 30,
    "date": "2018-02-04T23:54:00.000000Z"
@@ -429,7 +429,7 @@
   {
    "user": "eruvoore",
    "rank": 54,
-   "rps": 12739,
+   "rps": 12708,
    "score": 698683,
    "boards": 30,
    "date": "2022-08-07T07:45:35.000000Z"
@@ -437,7 +437,7 @@
   {
    "user": "messhi475",
    "rank": 55,
-   "rps": 13044,
+   "rps": 13033,
    "score": 698297,
    "boards": 30,
    "date": "2020-12-04T01:37:37.000000Z"
@@ -445,7 +445,7 @@
   {
    "user": "nanshitsujuukinzounaizou",
    "rank": 56,
-   "rps": 9599,
+   "rps": 9588,
    "score": 697746,
    "boards": 30,
    "date": "2023-11-19T06:15:06.000000Z"
@@ -453,7 +453,7 @@
   {
    "user": "xxHIMExx",
    "rank": 57,
-   "rps": 9826,
+   "rps": 9812,
    "score": 697401,
    "boards": 30,
    "date": "2015-11-06T04:49:00.000000Z"
@@ -461,7 +461,7 @@
   {
    "user": "official",
    "rank": 58,
-   "rps": 8876,
+   "rps": 8864,
    "score": 697329,
    "boards": 30,
    "date": "2007-04-28T06:00:00.000000Z"
@@ -469,7 +469,7 @@
   {
    "user": "enagem_akakuy",
    "rank": 59,
-   "rps": 14703,
+   "rps": 14682,
    "score": 663420,
    "boards": 29,
    "date": "2021-08-29T04:53:28.000000Z"
@@ -477,7 +477,7 @@
   {
    "user": "6harapikumin",
    "rank": 60,
-   "rps": 9776,
+   "rps": 9750,
    "score": 456538,
    "boards": 20,
    "date": "2024-06-02T14:11:14.000000Z"
@@ -485,7 +485,7 @@
   {
    "user": "hyogakibokaro",
    "rank": 61,
-   "rps": 8784,
+   "rps": 8767,
    "score": 405596,
    "boards": 18,
    "date": "2022-09-28T19:11:47.000000Z"
@@ -493,7 +493,7 @@
   {
    "user": "U3",
    "rank": 62,
-   "rps": 16107,
+   "rps": 16071,
    "score": 381676,
    "boards": 18,
    "date": "2017-04-22T19:56:00.000000Z"
@@ -501,14 +501,22 @@
   {
    "user": "chouhougekinamashindamagumokyanon",
    "rank": 63,
-   "rps": 4893,
+   "rps": 4881,
    "score": 377383,
    "boards": 15,
    "date": "2008-08-17T06:00:00.000000Z"
   },
   {
-   "user": "areiku",
+   "user": "yukimi",
    "rank": 64,
+   "rps": 5528,
+   "score": 346756,
+   "boards": 13,
+   "date": "2026-12-21T08:41:25.000000Z"
+  },
+  {
+   "user": "areiku",
+   "rank": 65,
    "rps": 9937,
    "score": 346068,
    "boards": 14,
@@ -516,24 +524,16 @@
   },
   {
    "user": "imedin0813",
-   "rank": 65,
-   "rps": 5047,
+   "rank": 66,
+   "rps": 5028,
    "score": 343466,
    "boards": 14,
    "date": "2017-10-15T11:32:00.000000Z"
   },
   {
-   "user": "yukimi",
-   "rank": 66,
-   "rps": 5062,
-   "score": 341730,
-   "boards": 13,
-   "date": "2026-12-08T10:51:38.000000Z"
-  },
-  {
    "user": "Spidman",
    "rank": 67,
-   "rps": 5003,
+   "rps": 4986,
    "score": 309855,
    "boards": 13,
    "date": "2020-12-05T00:38:53.000000Z"
@@ -557,7 +557,7 @@
   {
    "user": "agosuke",
    "rank": 70,
-   "rps": 2464,
+   "rps": 2455,
    "score": 267556,
    "boards": 9,
    "date": "2017-09-08T07:42:00.000000Z"
@@ -605,7 +605,7 @@
   {
    "user": "chappy4321",
    "rank": 76,
-   "rps": 2630,
+   "rps": 2615,
    "score": 207376,
    "boards": 8,
    "date": "2013-06-30T06:00:00.000000Z"
@@ -853,7 +853,7 @@
   {
    "user": "sergeant_guy",
    "rank": 107,
-   "rps": 274,
+   "rps": 264,
    "score": 48272,
    "boards": 1,
    "date": "2024-05-30T18:24:10.000000Z"
