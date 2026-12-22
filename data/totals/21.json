@@ -85,7 +85,7 @@
   {
    "user": "flyinghawk",
    "rank": 11,
-   "rps": 70395,
+   "rps": 70164,
    "score": 330841,
    "boards": 13,
    "date": "2020-07-23T20:59:07.000000Z"
@@ -93,7 +93,7 @@
   {
    "user": "yuyuyunkel",
    "rank": 12,
-   "rps": 75462,
+   "rps": 75176,
    "score": 330800,
    "boards": 13,
    "date": "2022-06-11T19:59:57.000000Z"
@@ -109,7 +109,7 @@
   {
    "user": "Z_pikmin",
    "rank": 14,
-   "rps": 67440,
+   "rps": 67154,
    "score": 330744,
    "boards": 13,
    "date": "2018-11-19T03:50:46.000000Z"
@@ -133,7 +133,7 @@
   {
    "user": "nikoshu_pik",
    "rank": 16,
-   "rps": 59202,
+   "rps": 58954,
    "score": 330660,
    "boards": 13,
    "date": "2021-06-14T04:37:03.000000Z"
@@ -141,22 +141,30 @@
   {
    "user": "mikou_musicgame",
    "rank": 18,
-   "rps": 60403,
+   "rps": 60203,
    "score": 330656,
    "boards": 13,
    "date": "2022-06-04T05:59:40.000000Z"
   },
   {
-   "user": "sectionmarilui",
+   "user": "Nanapik",
    "rank": 19,
-   "rps": 53381,
+   "rps": 54166,
+   "score": 330626,
+   "boards": 13,
+   "date": "2026-12-22T18:07:18.000000Z"
+  },
+  {
+   "user": "sectionmarilui",
+   "rank": 20,
+   "rps": 53150,
    "score": 330625,
    "boards": 13,
    "date": "2018-12-22T11:05:54.000000Z"
   },
   {
    "user": "pikitto",
-   "rank": 20,
+   "rank": 21,
    "rps": 55548,
    "score": 330621,
    "boards": 13,
@@ -164,32 +172,24 @@
   },
   {
    "user": "noamoa",
-   "rank": 21,
-   "rps": 54171,
+   "rank": 22,
+   "rps": 53841,
    "score": 330619,
    "boards": 13,
    "date": "2019-08-07T19:16:31.000000Z"
   },
   {
    "user": "alpha_0630",
-   "rank": 22,
+   "rank": 23,
    "rps": 50258,
    "score": 330605,
    "boards": 13,
    "date": "2026-10-13T04:39:24.000000Z"
   },
   {
-   "user": "Nanapik",
-   "rank": 23,
-   "rps": 51897,
-   "score": 330602,
-   "boards": 13,
-   "date": "2026-12-22T10:58:31.000000Z"
-  },
-  {
    "user": "makalogue",
    "rank": 24,
-   "rps": 43754,
+   "rps": 43568,
    "score": 330569,
    "boards": 13,
    "date": "2021-11-03T21:05:36.000000Z"
@@ -205,7 +205,7 @@
   {
    "user": "pikmin893",
    "rank": 26,
-   "rps": 45288,
+   "rps": 44981,
    "score": 330544,
    "boards": 13,
    "date": "2018-02-02T15:37:00.000000Z"
