@@ -49,6 +49,18 @@
    "console": 4,
    "comment": "そろそろ金塊がアボカドを追い越しそう",
    "tie": true
+  },
+  {
+   "id": 20957,
+   "uid": 315354511,
+   "user": "96_Leaf",
+   "score": 375,
+   "date": "2026-12-23T18:24:11.000000Z",
+   "video": "https://youtu.be/2EnASTiapk8",
+   "img": "20261224-032411-2190517629.jpg",
+   "console": 4,
+   "comment": "岩ピクミンは頭も固い",
+   "tie": false
   }
  ],
  "lower_is_better": false
