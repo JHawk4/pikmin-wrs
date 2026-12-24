@@ -23,6 +23,18 @@
    "console": 1,
    "comment": "コメントなし",
    "tie": true
+  },
+  {
+   "id": 20970,
+   "uid": 315518762,
+   "user": "Bl6AltMzq5Jx4aM",
+   "score": 10394,
+   "date": "2026-12-24T09:38:58.000000Z",
+   "video": "https://youtu.be/h-BDSghjIDo?si=_aYqU0LJLih9ie7R",
+   "img": "",
+   "console": 4,
+   "comment": "このコメントはコメントクイズに出題するほどではありません",
+   "tie": false
   }
  ],
  "lower_is_better": false
