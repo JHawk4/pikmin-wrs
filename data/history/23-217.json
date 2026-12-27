@@ -95,6 +95,18 @@
    "console": 2,
    "comment": "コメントなし",
    "tie": true
+  },
+  {
+   "id": 20989,
+   "uid": 315557765,
+   "user": "kobachi_no_udon",
+   "score": 16413,
+   "date": "2026-12-26T22:51:38.000000Z",
+   "video": "https://youtu.be/3q70w1f8TS8",
+   "img": "",
+   "console": 2,
+   "comment": "最初の毒管破壊ができてなかったのは痛すぎる",
+   "tie": false
   }
  ],
  "lower_is_better": false,
