@@ -61,7 +61,7 @@
   {
    "user": "Argent2home",
    "rank": 8,
-   "rps": 153370,
+   "rps": 152709,
    "score": 370667,
    "boards": 17,
    "date": "2026-12-06T14:19:59.000000Z"
@@ -77,7 +77,7 @@
   {
    "user": "Mutou_p2pw",
    "rank": 10,
-   "rps": 118198,
+   "rps": 117537,
    "score": 370596,
    "boards": 17,
    "date": "2026-12-12T15:15:46.000000Z"
@@ -93,7 +93,7 @@
   {
    "user": "yuyuyunkel",
    "rank": 12,
-   "rps": 102120,
+   "rps": 101543,
    "score": 370558,
    "boards": 17,
    "date": "2022-05-14T07:50:00.000000Z"
@@ -101,7 +101,7 @@
   {
    "user": "yukidaruma",
    "rank": 13,
-   "rps": 97609,
+   "rps": 97032,
    "score": 370555,
    "boards": 17,
    "date": "2023-04-22T10:36:26.000000Z"
@@ -155,20 +155,20 @@
    "date": "2020-06-13T01:14:21.000000Z"
   },
   {
-   "user": "pikmin893",
+   "user": "pikitto",
    "rank": 20,
+   "rps": 93116,
+   "score": 370528,
+   "boards": 17,
+   "date": "2026-12-28T04:31:26.000000Z"
+  },
+  {
+   "user": "pikmin893",
+   "rank": 21,
    "rps": 83552,
    "score": 370527,
    "boards": 17,
    "date": "2018-01-13T22:51:00.000000Z"
-  },
-  {
-   "user": "pikitto",
-   "rank": 21,
-   "rps": 91838,
-   "score": 370526,
-   "boards": 17,
-   "date": "2026-12-27T09:08:55.000000Z"
   },
   {
    "user": "noamoa",
@@ -581,7 +581,7 @@
   {
    "user": "KSK_yukaripik",
    "rank": 73,
-   "rps": 49695,
+   "rps": 49118,
    "score": 130283,
    "boards": 7,
    "date": "2026-05-17T05:20:59.000000Z"
