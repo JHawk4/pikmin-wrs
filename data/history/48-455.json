@@ -61,6 +61,18 @@
    "console": 4,
    "comment": "柵破壊を信じろ",
    "tie": false
+  },
+  {
+   "id": 20996,
+   "uid": 315481218,
+   "user": "iid01",
+   "score": 259,
+   "date": "2026-12-28T12:50:37.000000Z",
+   "video": "https://www.youtube.com/watch?v=JV4_G2NcBQQ",
+   "img": "",
+   "console": 4,
+   "comment": "コメントなし",
+   "tie": true
   }
  ],
  "lower_is_better": false

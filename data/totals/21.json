@@ -125,7 +125,7 @@
   {
    "user": "ikimono334",
    "rank": 16,
-   "rps": 58565,
+   "rps": 58415,
    "score": 330660,
    "boards": 13,
    "date": "2018-11-29T18:57:42.000000Z"
@@ -155,20 +155,20 @@
    "date": "2026-12-23T14:23:24.000000Z"
   },
   {
-   "user": "sectionmarilui",
+   "user": "pikitto",
    "rank": 20,
+   "rps": 55913,
+   "score": 330629,
+   "boards": 13,
+   "date": "2026-12-28T15:53:57.000000Z"
+  },
+  {
+   "user": "sectionmarilui",
+   "rank": 21,
    "rps": 53221,
    "score": 330625,
    "boards": 13,
    "date": "2018-12-22T11:05:54.000000Z"
-  },
-  {
-   "user": "pikitto",
-   "rank": 21,
-   "rps": 55193,
-   "score": 330622,
-   "boards": 13,
-   "date": "2026-12-28T05:46:29.000000Z"
   },
   {
    "user": "noamoa",
@@ -205,7 +205,7 @@
   {
    "user": "pikmin893",
    "rank": 26,
-   "rps": 45014,
+   "rps": 44864,
    "score": 330544,
    "boards": 13,
    "date": "2018-02-02T15:37:00.000000Z"
@@ -213,7 +213,7 @@
   {
    "user": "atmy_17",
    "rank": 27,
-   "rps": 39672,
+   "rps": 39486,
    "score": 330514,
    "boards": 13,
    "date": "2024-07-30T09:35:28.000000Z"
@@ -901,7 +901,7 @@
   {
    "user": "sazanka",
    "rank": 113,
-   "rps": 2869,
+   "rps": 2683,
    "score": 4930,
    "boards": 1,
    "date": "2020-12-14T07:43:40.000000Z"
@@ -909,7 +909,7 @@
   {
    "user": "sufida",
    "rank": 114,
-   "rps": 2510,
+   "rps": 2349,
    "score": 4929,
    "boards": 1,
    "date": "2020-12-08T10:04:24.000000Z"

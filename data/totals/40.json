@@ -13,7 +13,7 @@
   {
    "user": "albut3",
    "rank": 2,
-   "rps": 148970,
+   "rps": 149161,
    "score": 13363,
    "boards": 32,
    "date": "2026-12-26T06:05:55.000000Z"
@@ -53,7 +53,7 @@
   {
    "user": "96_Leaf",
    "rank": 7,
-   "rps": 129263,
+   "rps": 129242,
    "score": 9193,
    "boards": 27,
    "date": "2026-12-25T19:16:47.000000Z"
@@ -195,8 +195,16 @@
    "date": "2024-09-09T14:12:39.000000Z"
   },
   {
-   "user": "April_lapispik",
+   "user": "iid01",
    "rank": 25,
+   "rps": 48560,
+   "score": 4576,
+   "boards": 14,
+   "date": "2026-12-28T12:50:37.000000Z"
+  },
+  {
+   "user": "April_lapispik",
+   "rank": 26,
    "rps": 28688,
    "score": 4484,
    "boards": 11,
@@ -204,7 +212,7 @@
   },
   {
    "user": "spark573",
-   "rank": 26,
+   "rank": 27,
    "rps": 42179,
    "score": 4482,
    "boards": 13,
@@ -212,7 +220,7 @@
   },
   {
    "user": "qwertyuiop",
-   "rank": 27,
+   "rank": 28,
    "rps": 17580,
    "score": 4450,
    "boards": 12,
@@ -220,19 +228,11 @@
   },
   {
    "user": "pikitto",
-   "rank": 28,
+   "rank": 29,
    "rps": 46797,
    "score": 4412,
    "boards": 12,
    "date": "2026-12-10T08:08:03.000000Z"
-  },
-  {
-   "user": "iid01",
-   "rank": 29,
-   "rps": 45692,
-   "score": 4317,
-   "boards": 13,
-   "date": "2026-12-26T02:55:02.000000Z"
   },
   {
    "user": "yoshi0216",
@@ -253,7 +253,7 @@
   {
    "user": "SaSa_Nae",
    "rank": 32,
-   "rps": 34071,
+   "rps": 34050,
    "score": 4074,
    "boards": 12,
    "date": "2026-12-25T13:57:58.000000Z"
@@ -445,7 +445,7 @@
   {
    "user": "kirichaaaaaaaan",
    "rank": 56,
-   "rps": 16863,
+   "rps": 16842,
    "score": 1548,
    "boards": 5,
    "date": "2026-12-20T11:09:57.000000Z"
