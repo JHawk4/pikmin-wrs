@@ -73,6 +73,18 @@
    "console": 4,
    "comment": "コメントなし",
    "tie": true
+  },
+  {
+   "id": 21000,
+   "uid": 315426026,
+   "user": "albut3",
+   "score": 260,
+   "date": "2026-12-29T03:41:20.000000Z",
+   "video": "https://www.youtube.com/watch?v=EJwKY2EkZ2M",
+   "img": "",
+   "console": 4,
+   "comment": "2026ピク納めです",
+   "tie": false
   }
  ],
  "lower_is_better": false
