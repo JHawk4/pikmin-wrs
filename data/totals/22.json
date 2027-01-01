@@ -83,8 +83,16 @@
    "date": "2026-12-12T15:15:46.000000Z"
   },
   {
-   "user": "ikimono334",
+   "user": "pikitto",
    "rank": 11,
+   "rps": 98156,
+   "score": 370567,
+   "boards": 17,
+   "date": "2027-01-01T09:13:24.000000Z"
+  },
+  {
+   "user": "ikimono334",
+   "rank": 12,
    "rps": 95033,
    "score": 370560,
    "boards": 17,
@@ -92,7 +100,7 @@
   },
   {
    "user": "yuyuyunkel",
-   "rank": 12,
+   "rank": 13,
    "rps": 101543,
    "score": 370558,
    "boards": 17,
@@ -100,19 +108,11 @@
   },
   {
    "user": "yukidaruma",
-   "rank": 13,
+   "rank": 14,
    "rps": 96819,
    "score": 370555,
    "boards": 17,
    "date": "2023-04-22T10:36:26.000000Z"
-  },
-  {
-   "user": "pikitto",
-   "rank": 14,
-   "rps": 96876,
-   "score": 370553,
-   "boards": 17,
-   "date": "2027-01-01T06:38:31.000000Z"
   },
   {
    "user": "keisen2853",
@@ -125,7 +125,7 @@
   {
    "user": "fuji_luck",
    "rank": 16,
-   "rps": 87330,
+   "rps": 87135,
    "score": 370544,
    "boards": 17,
    "date": "2021-07-31T09:00:33.000000Z"
@@ -141,7 +141,7 @@
   {
    "user": "nikoshu_pik",
    "rank": 18,
-   "rps": 82379,
+   "rps": 82170,
    "score": 370532,
    "boards": 17,
    "date": "2021-11-16T04:27:49.000000Z"
@@ -165,7 +165,7 @@
   {
    "user": "pikmin893",
    "rank": 21,
-   "rps": 83552,
+   "rps": 83371,
    "score": 370527,
    "boards": 17,
    "date": "2018-01-13T22:51:00.000000Z"
@@ -205,7 +205,7 @@
   {
    "user": "makalogue",
    "rank": 26,
-   "rps": 44748,
+   "rps": 44591,
    "score": 370435,
    "boards": 17,
    "date": "2021-11-03T21:04:11.000000Z"
@@ -245,7 +245,7 @@
   {
    "user": "koppacha",
    "rank": 31,
-   "rps": 31422,
+   "rps": 31241,
    "score": 370365,
    "boards": 17,
    "date": "2026-12-12T15:38:18.000000Z"
@@ -277,7 +277,7 @@
   {
    "user": "Selenium_pikmin",
    "rank": 35,
-   "rps": 26192,
+   "rps": 26035,
    "score": 370318,
    "boards": 17,
    "date": "2015-11-01T03:58:00.000000Z"

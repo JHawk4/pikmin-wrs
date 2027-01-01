@@ -69,7 +69,7 @@
   {
    "user": "fuji_luck",
    "rank": 9,
-   "rps": 176653,
+   "rps": 176458,
    "score": 701570,
    "boards": 30,
    "date": "2021-08-24T09:51:19.000000Z"
@@ -139,20 +139,20 @@
    "date": "2020-07-19T07:46:25.000000Z"
   },
   {
-   "user": "nikoshu_pik",
+   "user": "pikitto",
    "rank": 18,
-   "rps": 141410,
+   "rps": 154069,
+   "score": 701200,
+   "boards": 30,
+   "date": "2027-01-01T09:13:24.000000Z"
+  },
+  {
+   "user": "nikoshu_pik",
+   "rank": 19,
+   "rps": 141201,
    "score": 701192,
    "boards": 30,
    "date": "2021-11-16T04:27:49.000000Z"
-  },
-  {
-   "user": "pikitto",
-   "rank": 19,
-   "rps": 152789,
-   "score": 701182,
-   "boards": 30,
-   "date": "2027-01-01T06:38:31.000000Z"
   },
   {
    "user": "noamoa",
@@ -197,7 +197,7 @@
   {
    "user": "pikmin893",
    "rank": 25,
-   "rps": 128416,
+   "rps": 128235,
    "score": 701071,
    "boards": 30,
    "date": "2018-02-02T15:37:00.000000Z"
@@ -213,7 +213,7 @@
   {
    "user": "makalogue",
    "rank": 27,
-   "rps": 87986,
+   "rps": 87829,
    "score": 701004,
    "boards": 30,
    "date": "2021-11-03T21:05:36.000000Z"
@@ -261,7 +261,7 @@
   {
    "user": "koppacha",
    "rank": 33,
-   "rps": 55741,
+   "rps": 55560,
    "score": 700646,
    "boards": 30,
    "date": "2026-12-12T15:38:18.000000Z"
@@ -301,7 +301,7 @@
   {
    "user": "Selenium_pikmin",
    "rank": 38,
-   "rps": 40232,
+   "rps": 40075,
    "score": 700300,
    "boards": 30,
    "date": "2015-11-01T03:58:00.000000Z"
