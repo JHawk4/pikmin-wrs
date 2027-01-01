@@ -37,6 +37,18 @@
    "console": 4,
    "comment": "赤ピクミンは氷(ひ)に弱い",
    "tie": false
+  },
+  {
+   "id": 21051,
+   "uid": 315788327,
+   "user": "iid01",
+   "score": 450,
+   "date": "2027-01-01T04:28:12.000000Z",
+   "video": "https://www.youtube.com/watch?v=sjjV3gJjokI",
+   "img": "",
+   "console": 4,
+   "comment": "コメントなし",
+   "tie": false
   }
  ],
  "lower_is_better": false

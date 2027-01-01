@@ -3,33 +3,33 @@
  "name": "だれでもダンドリ検定",
  "rows": [
   {
-   "user": "96_Leaf",
+   "user": "iid01",
    "rank": 1,
-   "rps": 54184,
+   "rps": 52308,
+   "score": 5026,
+   "boards": 15,
+   "date": "2027-01-01T04:28:12.000000Z"
+  },
+  {
+   "user": "96_Leaf",
+   "rank": 2,
+   "rps": 54167,
    "score": 4996,
    "boards": 15,
    "date": "2026-12-25T19:16:47.000000Z"
   },
   {
    "user": "albut3",
-   "rank": 2,
-   "rps": 47634,
+   "rank": 3,
+   "rps": 47656,
    "score": 4989,
    "boards": 15,
    "date": "2026-12-29T03:41:20.000000Z"
   },
   {
-   "user": "iid01",
-   "rank": 3,
-   "rps": 50014,
-   "score": 4576,
-   "boards": 14,
-   "date": "2026-12-28T12:50:37.000000Z"
-  },
-  {
    "user": "koppacha",
    "rank": 4,
-   "rps": 25619,
+   "rps": 25651,
    "score": 4537,
    "boards": 15,
    "date": "2026-12-30T18:54:46.000000Z"
@@ -37,7 +37,7 @@
   {
    "user": "SaSa_Nae",
    "rank": 5,
-   "rps": 36953,
+   "rps": 36984,
    "score": 4470,
    "boards": 13,
    "date": "2026-12-30T07:40:32.000000Z"
@@ -61,7 +61,7 @@
   {
    "user": "Super_Sonic_WINGs",
    "rank": 8,
-   "rps": 21639,
+   "rps": 21671,
    "score": 3967,
    "boards": 12,
    "date": "2026-12-16T22:33:39.000000Z"
