@@ -29,7 +29,7 @@
   {
    "user": "kobachi_no_udon",
    "rank": 4,
-   "rps": 145551,
+   "rps": 145133,
    "score": 331400,
    "boards": 13,
    "date": "2026-11-26T09:28:19.000000Z"
@@ -85,7 +85,7 @@
   {
    "user": "flyinghawk",
    "rank": 11,
-   "rps": 69955,
+   "rps": 69477,
    "score": 330841,
    "boards": 13,
    "date": "2020-07-23T20:59:07.000000Z"
@@ -123,8 +123,16 @@
    "date": "2026-10-09T00:27:45.000000Z"
   },
   {
-   "user": "ikimono334",
+   "user": "pikitto",
    "rank": 16,
+   "rps": 57255,
+   "score": 330674,
+   "boards": 13,
+   "date": "2027-01-02T11:04:11.000000Z"
+  },
+  {
+   "user": "ikimono334",
+   "rank": 17,
    "rps": 58415,
    "score": 330660,
    "boards": 13,
@@ -132,7 +140,7 @@
   },
   {
    "user": "nikoshu_pik",
-   "rank": 16,
+   "rank": 17,
    "rps": 59031,
    "score": 330660,
    "boards": 13,
@@ -140,7 +148,7 @@
   },
   {
    "user": "mikou_musicgame",
-   "rank": 18,
+   "rank": 19,
    "rps": 59894,
    "score": 330656,
    "boards": 13,
@@ -148,19 +156,11 @@
   },
   {
    "user": "Nanapik",
-   "rank": 19,
+   "rank": 20,
    "rps": 55740,
    "score": 330637,
    "boards": 13,
    "date": "2026-12-23T14:23:24.000000Z"
-  },
-  {
-   "user": "pikitto",
-   "rank": 20,
-   "rps": 55913,
-   "score": 330633,
-   "boards": 13,
-   "date": "2027-01-01T09:11:17.000000Z"
   },
   {
    "user": "sectionmarilui",
@@ -229,7 +229,7 @@
   {
    "user": "ryuun",
    "rank": 29,
-   "rps": 38171,
+   "rps": 37725,
    "score": 330357,
    "boards": 13,
    "date": "2021-03-18T16:48:00.000000Z"

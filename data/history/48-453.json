@@ -61,6 +61,18 @@
    "console": 4,
    "comment": "岩ピクミンは頭も固い",
    "tie": false
+  },
+  {
+   "id": 21075,
+   "uid": 315036467,
+   "user": "kirichaaaaaaaan",
+   "score": 375,
+   "date": "2027-01-02T15:59:30.000000Z",
+   "video": "https://youtu.be/Hf4rtfr-Cso?si=5KaGmauVlOz6L6GY",
+   "img": "",
+   "console": 4,
+   "comment": "初動だけ微調整しました",
+   "tie": true
   }
  ],
  "lower_is_better": false
