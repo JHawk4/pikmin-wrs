@@ -5,7 +5,7 @@
   {
    "user": "iid01",
    "rank": 1,
-   "rps": 52880,
+   "rps": 53071,
    "score": 5026,
    "boards": 15,
    "date": "2027-01-01T04:28:12.000000Z"
@@ -13,7 +13,7 @@
   {
    "user": "96_Leaf",
    "rank": 2,
-   "rps": 54483,
+   "rps": 54643,
    "score": 4996,
    "boards": 15,
    "date": "2026-12-25T19:16:47.000000Z"
@@ -21,7 +21,7 @@
   {
    "user": "spark573",
    "rank": 3,
-   "rps": 44820,
+   "rps": 44969,
    "score": 4994,
    "boards": 15,
    "date": "2027-01-01T11:59:58.000000Z"
@@ -29,7 +29,7 @@
   {
    "user": "albut3",
    "rank": 4,
-   "rps": 47871,
+   "rps": 48009,
    "score": 4989,
    "boards": 15,
    "date": "2026-12-29T03:41:20.000000Z"
@@ -37,7 +37,7 @@
   {
    "user": "koppacha",
    "rank": 5,
-   "rps": 25672,
+   "rps": 25793,
    "score": 4537,
    "boards": 15,
    "date": "2026-12-30T18:54:46.000000Z"
@@ -45,7 +45,7 @@
   {
    "user": "SaSa_Nae",
    "rank": 6,
-   "rps": 37004,
+   "rps": 37134,
    "score": 4470,
    "boards": 13,
    "date": "2026-12-30T07:40:32.000000Z"
@@ -61,7 +61,7 @@
   {
    "user": "Super_Sonic_WINGs",
    "rank": 8,
-   "rps": 21691,
+   "rps": 21812,
    "score": 3967,
    "boards": 12,
    "date": "2026-12-16T22:33:39.000000Z"
@@ -117,14 +117,22 @@
   {
    "user": "kirichaaaaaaaan",
    "rank": 15,
-   "rps": 20439,
+   "rps": 20630,
    "score": 1998,
    "boards": 6,
    "date": "2027-01-01T13:19:08.000000Z"
   },
   {
-   "user": "parareru",
+   "user": "April_lapispik",
    "rank": 16,
+   "rps": 7493,
+   "score": 1697,
+   "boards": 5,
+   "date": "2027-01-02T04:57:12.000000Z"
+  },
+  {
+   "user": "parareru",
+   "rank": 17,
    "rps": 9265,
    "score": 1641,
    "boards": 5,
@@ -132,7 +140,7 @@
   },
   {
    "user": "mercysnow",
-   "rank": 17,
+   "rank": 18,
    "rps": 24539,
    "score": 1629,
    "boards": 6,
@@ -140,19 +148,11 @@
   },
   {
    "user": "toripoppo0307",
-   "rank": 18,
+   "rank": 19,
    "rps": 15189,
    "score": 1523,
    "boards": 6,
    "date": "2026-11-13T23:59:32.000000Z"
-  },
-  {
-   "user": "April_lapispik",
-   "rank": 19,
-   "rps": 5902,
-   "score": 1332,
-   "boards": 4,
-   "date": "2026-12-31T10:05:16.000000Z"
   },
   {
    "user": "wnsrn8650",
